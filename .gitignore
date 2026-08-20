@@ -1,0 +1,15 @@
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.wrangler/
+dist/
+build/
+worker/
+.dev.vars
+.env
+.env.*
+*.bak
+*.log
+*:Zone.Identifier
+*.tsbuildinfo

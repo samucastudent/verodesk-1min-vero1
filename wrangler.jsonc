@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "verodesk-1min-vero1",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-07-25",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "ONE_MIN_CHAT_API_URL": "https://api.1min.ai/api/chat-with-ai",
+    "ONE_MIN_API_URL": "https://api.1min.ai/api/features",
+    "ONE_MIN_ASSET_URL": "https://api.1min.ai/api/assets",
+    "ONE_MIN_MODELS_API_URL": "https://api.1min.ai/models"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "RATE_LIMIT_STORE",
+      "id": "88f580e72bbf46eba2e8ad7b04872e64"
+    },
+    {
+      "binding": "MODEL_CACHE",
+      "id": "ebec182ce32e42c38601d6ceaa9347fc"
+    }
+  ]
+}
